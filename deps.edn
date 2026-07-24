@@ -3,9 +3,9 @@
    org.clojure/clojure {:mvn/version "1.12.5"}
    eu.maveniverse.maven.mima/context {:mvn/version "2.4.45"}
    eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.45"}
-   com.cognitect.aws/api {:mvn/version "0.8.824"}
-   com.cognitect.aws/endpoints {:mvn/version "871.2.44.12"}
-   com.cognitect.aws/s3 {:mvn/version "871.2.43.0"}
+   com.cognitect.aws/api {:mvn/version "0.8.838"}
+   com.cognitect.aws/endpoints {:mvn/version "871.2.47.0"}
+   com.cognitect.aws/s3 {:mvn/version "871.2.46.17"}
  }
  :aliases {
    :test {:extra-paths ["src/test/clojure"]

@@ -50,17 +50,17 @@
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>api</artifactId>
-      <version>0.8.824</version>
+      <version>0.8.838</version>
     </dependency>
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>endpoints</artifactId>
-      <version>871.2.44.12</version>
+      <version>871.2.47.0</version>
     </dependency>
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>s3</artifactId>
-      <version>871.2.43.0</version>
+      <version>871.2.46.17</version>
     </dependency>
   </dependencies>
 
