@@ -22,7 +22,7 @@
     <!-- used for build -->
     <clojure.warnOnReflection>true</clojure.warnOnReflection>
     <clojure.version>1.12.5</clojure.version>
-    <mimaVersion>2.4.46</mimaVersion>
+    <mimaVersion>2.4.45</mimaVersion>
   </properties>
 
   <dependencies>
