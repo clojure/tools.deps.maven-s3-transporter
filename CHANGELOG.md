@@ -1,7 +1,7 @@
 Changelog
 ===========
 
-* next
+* 0.1.13 on Sep 2, 2026
   * Update to latest deps
 * 0.1.4 on Jul 24, 2026
   * Update to newer MIMA and AWS deps

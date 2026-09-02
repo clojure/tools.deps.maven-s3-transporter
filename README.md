@@ -5,20 +5,20 @@ Maven transporter implementation for accessing s3 Maven repository resources in 
 
 # Release Information
 
-Latest release: 0.1.4
+Latest release: 0.1.13
 
 * [All released versions](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.clojure%22%20AND%20a%3A%22tools.deps.maven-s3-transporter%22)
 
 [deps.edn](https://clojure.org/guides/deps_and_cli) dependency information:
 
 ```
-org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.1.4"}
+org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.1.13"}
 ```
 
 [Leiningen](https://github.com/technomancy/leiningen/) dependency information:
 
 ```
-[org.clojure/tools.deps.maven-s3-transporter "0.1.4"]
+[org.clojure/tools.deps.maven-s3-transporter "0.1.13"]
 ```
 
 [Maven](https://maven.apache.org) dependency information:
@@ -27,7 +27,7 @@ org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.1.4"}
 <dependency>
   <groupId>org.clojure</groupId>
   <artifactId>tools.deps.maven-s3-transporter</artifactId>
-  <version>0.1.4</version>
+  <version>0.1.13</version>
 </dependency>
 ```
 
