@@ -1,11 +1,11 @@
 {:paths ["src/main/clojure" "src/main/resources"]
  :deps {
-   org.clojure/clojure {:mvn/version "1.12.5"}
-   eu.maveniverse.maven.mima/context {:mvn/version "2.4.45"}
-   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.45"}
+   org.clojure/clojure {:mvn/version "1.12.6"}
+   eu.maveniverse.maven.mima/context {:mvn/version "2.4.48"}
+   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.48"}
    com.cognitect.aws/api {:mvn/version "0.8.838"}
-   com.cognitect.aws/endpoints {:mvn/version "871.2.47.0"}
-   com.cognitect.aws/s3 {:mvn/version "871.2.46.17"}
+   com.cognitect.aws/endpoints {:mvn/version "871.2.53.2"}
+   com.cognitect.aws/s3 {:mvn/version "871.2.51.4"}
  }
  :aliases {
    :test {:extra-paths ["src/test/clojure"]
@@ -18,7 +18,7 @@
          :main-opts ["-m" "clj-watson.cli" "scan" "-p" "deps.edn"]}
 
    ;; clj -M:outdated
-   :outdated {:extra-deps {com.github.liquidz/antq {:mvn/version "2.11.1276"}}
+   :outdated {:extra-deps {com.github.liquidz/antq {:mvn/version "2.11.1300"}}
              :main-opts ["-m" "antq.core"]}
  }
 }

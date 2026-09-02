@@ -21,8 +21,8 @@
   <properties>
     <!-- used for build -->
     <clojure.warnOnReflection>true</clojure.warnOnReflection>
-    <clojure.version>1.12.5</clojure.version>
-    <mimaVersion>2.4.45</mimaVersion>
+    <clojure.version>1.12.6</clojure.version>
+    <mimaVersion>2.4.48</mimaVersion>
   </properties>
 
   <dependencies>
@@ -55,12 +55,12 @@
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>endpoints</artifactId>
-      <version>871.2.47.0</version>
+      <version>871.2.53.2</version>
     </dependency>
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>s3</artifactId>
-      <version>871.2.46.17</version>
+      <version>871.2.51.4</version>
     </dependency>
   </dependencies>
 
