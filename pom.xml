@@ -109,7 +109,7 @@
   <scm>
     <connection>scm:git:git@github.com:clojure/tools.deps.maven-s3-transporter.git</connection>
     <developerConnection>scm:git:git@github.com:clojure/tools.deps.maven-s3-transporter.git</developerConnection>
-    <url>git@github.com:clojure/tools.deps.maven-s3-transporter.git</url>
+    <url>https://github.com/clojure/tools.deps.maven-s3-transporter</url>
     <tag>HEAD</tag>
   </scm>
 
