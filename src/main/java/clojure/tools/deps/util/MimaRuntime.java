@@ -13,10 +13,8 @@ import eu.maveniverse.maven.mima.context.Lookup;
 import eu.maveniverse.maven.mima.runtime.shared.PreBoot;
 import eu.maveniverse.maven.mima.runtime.standalonestatic.MemoizingRepositorySystemSupplierLookup;
 import eu.maveniverse.maven.mima.runtime.standalonestatic.StandaloneStaticRuntime;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.Collections;
 import org.eclipse.aether.spi.connector.transport.TransporterFactory;
-import org.eclipse.aether.transport.http.ChecksumExtractor;
 
 public final class MimaRuntime extends StandaloneStaticRuntime {
 
@@ -27,15 +25,12 @@ public final class MimaRuntime extends StandaloneStaticRuntime {
         super("tools.deps", 30);
     }
 
-    private final Lookup lookup = new MemoizingRepositorySystemSupplierLookup() {
-        @Override
-        protected Map<String, TransporterFactory> getTransporterFactories(
-                Map<String, ChecksumExtractor> extractors) {
-            Map<String, TransporterFactory> m = new HashMap<>(super.getTransporterFactories(extractors));
-            m.put("s3", new S3TransporterFactory());
-            return m;
-        }
-    };
+    // MIMA 3 merges these "static extensions" into the default component maps
+    // (e.g. file/apache transporters), so this adds "s3" alongside them.
+    private final Lookup lookup = new MemoizingRepositorySystemSupplierLookup(
+            Collections.singletonMap(
+                    TransporterFactory.class,
+                    Collections.singletonMap("s3", new S3TransporterFactory())));
 
     @Override
     protected Lookup createRepositorySystemLookup(PreBoot preBoot) {

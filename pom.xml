@@ -8,7 +8,7 @@
   <parent>
     <groupId>org.clojure</groupId>
     <artifactId>pom.contrib</artifactId>
-    <version>1.4.0</version>
+    <version>1.4.5</version>
   </parent>
 
   <developers>
@@ -21,8 +21,8 @@
   <properties>
     <!-- used for build -->
     <clojure.warnOnReflection>true</clojure.warnOnReflection>
-    <clojure.version>1.12.6</clojure.version>
-    <mimaVersion>2.4.48</mimaVersion>
+    <clojure.version>1.12.8</clojure.version>
+    <mimaVersion>3.0.4</mimaVersion>
   </properties>
 
   <dependencies>
@@ -50,17 +50,17 @@
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>api</artifactId>
-      <version>0.8.838</version>
+      <version>0.8.847</version>
     </dependency>
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>endpoints</artifactId>
-      <version>871.2.53.2</version>
+      <version>871.2.61.1</version>
     </dependency>
     <dependency>
       <groupId>com.cognitect.aws</groupId>
       <artifactId>s3</artifactId>
-      <version>871.2.51.4</version>
+      <version>871.2.61.1</version>
     </dependency>
   </dependencies>
 

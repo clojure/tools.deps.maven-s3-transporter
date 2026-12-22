@@ -1,11 +1,11 @@
 {:paths ["src/main/clojure" "src/main/resources"]
  :deps {
-   org.clojure/clojure {:mvn/version "1.12.6"}
-   eu.maveniverse.maven.mima/context {:mvn/version "2.4.48"}
-   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.48"}
-   com.cognitect.aws/api {:mvn/version "0.8.838"}
-   com.cognitect.aws/endpoints {:mvn/version "871.2.53.2"}
-   com.cognitect.aws/s3 {:mvn/version "871.2.51.4"}
+   org.clojure/clojure {:mvn/version "1.12.8"}
+   eu.maveniverse.maven.mima/context {:mvn/version "3.0.4"}
+   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "3.0.4"}
+   com.cognitect.aws/api {:mvn/version "0.8.847"}
+   com.cognitect.aws/endpoints {:mvn/version "871.2.61.1"}
+   com.cognitect.aws/s3 {:mvn/version "871.2.61.1"}
  }
  :aliases {
    :test {:extra-paths ["src/test/clojure"]
