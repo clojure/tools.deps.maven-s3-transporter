@@ -1,6 +1,8 @@
 Changelog
 ===========
 
+* 0.2.23 on Dec 22, 2026
+  * Update to latest deps
 * 0.1.13 on Sep 2, 2026
   * Update to latest deps
 * 0.1.4 on Jul 24, 2026
