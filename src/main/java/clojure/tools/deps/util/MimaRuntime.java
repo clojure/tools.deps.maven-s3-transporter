@@ -25,8 +25,7 @@ public final class MimaRuntime extends StandaloneStaticRuntime {
         super("tools.deps", 30);
     }
 
-    // MIMA 3 merges these "static extensions" into the default component maps
-    // (e.g. file/apache transporters), so this adds "s3" alongside them.
+    // Add s3 static extension to default components
     private final Lookup lookup = new MemoizingRepositorySystemSupplierLookup(
             Collections.singletonMap(
                     TransporterFactory.class,
