@@ -9,11 +9,12 @@
  */
 package clojure.tools.deps.util;
 
-import eu.maveniverse.maven.mima.context.Lookup;
-import eu.maveniverse.maven.mima.runtime.shared.PreBoot;
-import eu.maveniverse.maven.mima.runtime.standalonestatic.MemoizingRepositorySystemSupplierLookup;
+import eu.maveniverse.maven.mima.context.Context;
+import eu.maveniverse.maven.mima.context.ContextOverrides;
 import eu.maveniverse.maven.mima.runtime.standalonestatic.StandaloneStaticRuntime;
 import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
 import org.eclipse.aether.spi.connector.transport.TransporterFactory;
 
 public final class MimaRuntime extends StandaloneStaticRuntime {
@@ -25,14 +26,13 @@ public final class MimaRuntime extends StandaloneStaticRuntime {
         super("tools.deps", 30);
     }
 
-    // Add s3 static extension to default components
-    private final Lookup lookup = new MemoizingRepositorySystemSupplierLookup(
-            Collections.singletonMap(
-                    TransporterFactory.class,
-                    Collections.singletonMap("s3", new S3TransporterFactory())));
-
     @Override
-    protected Lookup createRepositorySystemLookup(PreBoot preBoot) {
-        return lookup;
+    public Context create(ContextOverrides overrides) {
+        // Add s3 static extension to default components
+        Map<Class<?>, Map<String, Object>> ext = new HashMap<>(overrides.getStaticExtensions());
+        Map<String, Object> tf = new HashMap<>(ext.getOrDefault(TransporterFactory.class, Collections.emptyMap()));
+        tf.put("s3", new S3TransporterFactory());
+        ext.put(TransporterFactory.class, tf);
+        return super.create(overrides.toBuilder().withStaticExtensions(ext).build());
     }
 }
