@@ -1,7 +1,7 @@
 Changelog
 ===========
 
-* next
+* 0.2.29 on Dec 30, 2026
   * Fix linting issues
 * 0.2.23 on Dec 22, 2026
   * Update to latest deps
