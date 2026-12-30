@@ -11,6 +11,10 @@
    :test {:extra-paths ["src/test/clojure"]
           :extra-deps  {org.slf4j/slf4j-nop {:mvn/version "2.0.20"}}}
 
+   ;; clj -M:lint
+   :lint {:replace-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.01"}}
+          :main-opts ["-m" "clj-kondo.main" "--lint" "src/main/clojure" "--lint" "src/test/clojure"]}
+
    ;; clj -M:cve
    :cve {:extra-deps {io.github.clj-holmes/clj-watson {:git/tag "v6.1.0" :git/sha "be98e4d"}}
          :extra-paths [".clj-watson"]
