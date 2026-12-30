@@ -1,6 +1,8 @@
 Changelog
 ===========
 
+* next
+  * TDEPS-287 Add s3 extension for every Context creation, not lazily 
 * 0.2.29 on Dec 30, 2026
   * Fix linting issues
 * 0.2.23 on Dec 22, 2026
