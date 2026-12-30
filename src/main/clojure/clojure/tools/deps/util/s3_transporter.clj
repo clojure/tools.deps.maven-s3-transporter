@@ -57,7 +57,7 @@
       (stream-copy output-stream is offset on-read)
       (let [{:keys [cognitect.anomalies/category cognitect.http-client/throwable cognitect.anomalies/message]} s3-response]
         (if (#{:cognitect.anomalies/forbidden :cognitect.anomalies/not-found} category)
-          (throw (ex-info "Artifact not found" {:bucket bucket, :path path, :reason category}))
+          (throw (ex-info "Artifact not found" {:bucket bucket, :path path, :reason category, :message message}))
           (throw (ex-info (format "Unexpected error downloading artifact from %s" bucket)
                    {:bucket bucket, :path path, :reason category} throwable)))))))
 
@@ -111,7 +111,7 @@
           Transporter/ERROR_OTHER))
       ;;(put [_ ^PutTask put-task])   ;; not supported
       (close [_]
-        (when on-close (on-close))))))
+        (on-close)))))
 
 (comment
   (require '[cognitect.aws.client.api :as aws] 'clojure.repl)
